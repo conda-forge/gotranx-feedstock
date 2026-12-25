@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "2.11.1"
+  version: "2.12.0"
 
 package:
   name: gotranx
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/gotranx/gotranx-${{ version }}.tar.gz
-  sha256: 527dcd88903649e4730d4bf15e4820e183c54131c34114a2bae2eaf9d18d42a6
+  sha256: 967118d20ef5b52448901754ea546d556d5b0f86fb277e59575db9b3bc522ad9
 
 build:
   number: 0
